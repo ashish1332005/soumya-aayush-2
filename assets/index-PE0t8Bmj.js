@@ -523,25 +523,13 @@ function bV(){
             draggable: !1
           }),
           d.jsxs("div", {
-            className: "flex flex-col items-center gap-0.5 pt-1",
+            className: "invitation-top-blessing flex flex-col items-center gap-0.5",
             children: [
-              d.jsxs("svg", {
-                viewBox: "0 0 80 80",
-                className: "w-7 h-7 text-[#b98a50]",
-                fill: "none",
-                "aria-label": "Jain Symbol",
-                children: [
-                  d.jsx("path", { d: "M40 8 L58 24 L50 42 L58 64 L40 72 L22 64 L30 42 L22 24 Z", stroke: "currentColor", strokeWidth: "1.8", fill: "rgba(185,138,80,0.08)" }),
-                  d.jsx("path", { d: "M28 19 Q40 27 52 19", stroke: "currentColor", strokeWidth: "1.8", strokeLinecap: "round" }),
-                  d.jsx("circle", { cx: "40", cy: "15.5", r: "2", fill: "currentColor" }),
-                  d.jsx("circle", { cx: "35", cy: "25", r: "1.3", fill: "currentColor" }),
-                  d.jsx("circle", { cx: "40", cy: "25", r: "1.3", fill: "currentColor" }),
-                  d.jsx("circle", { cx: "45", cy: "25", r: "1.3", fill: "currentColor" }),
-                  d.jsx("path", { d: "M40 31 V43 M34 37 H46 M40 31 H45 M40 43 H35 M34 37 V32 M46 37 V42", stroke: "currentColor", strokeWidth: "1.6", strokeLinecap: "round" }),
-                  d.jsx("circle", { cx: "40", cy: "56", r: "7.5", stroke: "currentColor", strokeWidth: "1.5" }),
-                  d.jsx("circle", { cx: "40", cy: "56", r: "2", fill: "currentColor" }),
-                  d.jsx("path", { d: "M40 48.5 V63.5 M32.5 56 H47.5", stroke: "currentColor", strokeWidth: "1.2" })
-                ]
+              d.jsx("img", {
+                src: "/assets/wedding/jain_symbol_transparent.png",
+                alt: "Jain Symbol",
+                className: "invitation-jain-logo pointer-events-none select-none",
+                draggable: !1
               }),
               d.jsx("p", {
                 className: "invitation-shree-small",
@@ -1302,7 +1290,7 @@ function W8() {
             children: [
               d.jsxs("a", { className: "rsvp-only-item", href: "tel:+919828542928", children: [d.jsx("span", { className: "rsvp-only-name", children: "Hemant Chhajed" }), d.jsx("span", { className: "rsvp-only-phone", children: "98285 42928" })] }),
               d.jsxs("a", { className: "rsvp-only-item", href: "tel:+919930524620", children: [d.jsx("span", { className: "rsvp-only-name", children: "Sanjeev Chhajed" }), d.jsx("span", { className: "rsvp-only-phone", children: "99305 24620" })] }),
-              d.jsxs("a", { className: "rsvp-only-item", href: "tel:+918058792634", children: [d.jsx("span", { className: "rsvp-only-name", children: "Piyush Chhajed" }), d.jsx("span", { className: "rsvp-only-phone", children: "80587 92634" })] })
+              d.jsxs("a", { className: "rsvp-only-item", href: "tel:+918058792634", children: [d.jsx("span", { className: "rsvp-only-name", children: "Piyush Nagori" }), d.jsx("span", { className: "rsvp-only-phone", children: "80587 92634" })] })
             ]
           })
         ]
@@ -1325,10 +1313,10 @@ function H8({name1:e,name2:t,date:n,date2:r}){
       viewport:{once:!0},
       transition:{duration:.8},
       children:[
-        d.jsxs("p",{
-          className:"text-4xl sm:text-5xl md:text-6xl text-foreground mt-0 mb-2 leading-tight font-normal",
-          style:{fontFamily:"'Alex Brush', 'Great Vibes', cursive"},
-          children:[e," ",d.jsx("span",{className:"text-3xl md:text-4xl text-foreground/50 italic",children:"&"})," ",t]
+        d.jsx("p",{
+          className:"closing-awaiting-line text-4xl sm:text-5xl md:text-6xl text-foreground mt-0 mb-2 leading-tight font-normal",
+          style:{fontFamily:"'Pinyon Script', cursive"},
+          children:"Awaiting Your Presence"
         }),
         d.jsx("p",{className:"text-base text-foreground/60 font-body tracking-wide",children:a(n)}),
         r&&d.jsx("p",{className:"text-base text-foreground/60 font-body tracking-wide",children:a(r)}),
