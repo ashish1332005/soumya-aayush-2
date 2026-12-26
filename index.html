@@ -2860,16 +2860,17 @@
       #invitation.invitation-clean-section .invitation-connector {
         margin: 10px auto 8px !important;
       }
-      /* Calm, eye-soothing pastel watercolor washes on <main> — crisp Hero flowers, exact #feebe9 seam match */
+      /* Calm, balanced pastel watercolor canvas on <main> (soft blush-pink, botanical sage-green, sky-blue & warm peach) */
       main.bg-background {
         background-color: #feebe9 !important;
         background-image:
-          radial-gradient(ellipse 78% 12% at 86% 28%, rgba(199, 223, 251, 0.22) 0%, transparent 74%),
-          radial-gradient(ellipse 76% 12% at 14% 40%, rgba(252, 226, 206, 0.26) 0%, transparent 74%),
-          radial-gradient(ellipse 78% 12% at 84% 52%, rgba(246, 198, 206, 0.22) 0%, transparent 74%),
-          radial-gradient(ellipse 74% 12% at 16% 64%, rgba(199, 223, 251, 0.20) 0%, transparent 74%),
-          radial-gradient(ellipse 76% 12% at 82% 76%, rgba(252, 226, 206, 0.24) 0%, transparent 74%),
-          radial-gradient(ellipse 74% 10% at 20% 85%, rgba(246, 198, 206, 0.20) 0%, transparent 74%) !important;
+          radial-gradient(ellipse 78% 12% at 88% 25%, rgba(196, 222, 250, 0.26) 0%, transparent 74%),
+          radial-gradient(ellipse 76% 12% at 12% 35%, rgba(198, 224, 206, 0.28) 0%, transparent 74%),
+          radial-gradient(ellipse 78% 12% at 86% 46%, rgba(246, 194, 204, 0.28) 0%, transparent 74%),
+          radial-gradient(ellipse 76% 12% at 14% 58%, rgba(252, 226, 204, 0.28) 0%, transparent 74%),
+          radial-gradient(ellipse 76% 12% at 86% 69%, rgba(198, 224, 206, 0.28) 0%, transparent 74%),
+          radial-gradient(ellipse 76% 11% at 16% 80%, rgba(246, 194, 204, 0.26) 0%, transparent 74%),
+          radial-gradient(ellipse 72% 10% at 82% 88%, rgba(196, 222, 250, 0.24) 0%, transparent 74%) !important;
       }
       #invitation.invitation-clean-section,
       .couple-pic-section,
@@ -2885,9 +2886,18 @@
       .hero-pastel-section {
         background-color: #feebe9 !important;
       }
+      /* Ultra-thin 18px bottom micro-feather below the flowers to erase the 1px seam invisibly */
       .hero-pastel-section::after {
-        content: none !important;
-        display: none !important;
+        content: "" !important;
+        display: block !important;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 18px;
+        background: linear-gradient(to bottom, rgba(254, 235, 233, 0), #feebe9);
+        pointer-events: none;
+        z-index: 6;
       }
       .hero-full-bg {
         -webkit-mask-image: none !important;
