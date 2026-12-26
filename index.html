@@ -2912,10 +2912,45 @@
         -webkit-mask-image: none !important;
         mask-image: none !important;
       }
+      /* Curved "TAP TO OPEN" arc sitting cleanly above the gold AS wax seal with zero overlap */
+      .ss-curved-tap-btn {
+        position: absolute;
+        z-index: 30;
+        left: 50%;
+        top: 37.5%;
+        transform: translateX(-50%);
+        width: clamp(230px, 66vw, 310px);
+        padding: 0;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        pointer-events: auto;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+        animation: ss-curved-tap-pulse 2.6s ease-in-out infinite;
+      }
+      .ss-curved-tap-svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+      }
+      .ss-curved-tap-text {
+        fill: #7b4e48;
+        font-family: 'Cinzel', 'EB Garamond', Georgia, serif;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.24em;
+        filter: drop-shadow(0 1px 4px rgba(255, 250, 245, 0.95));
+      }
+      @keyframes ss-curved-tap-pulse {
+        0%, 100% { opacity: 0.96; transform: translateX(-50%) translateY(0px); }
+        50% { opacity: 0.62; transform: translateX(-50%) translateY(-3px); }
+      }
     </style>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=199"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=200"></script>
   </body>
 </html>
