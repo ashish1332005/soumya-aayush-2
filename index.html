@@ -2860,37 +2860,29 @@
       #invitation.invitation-clean-section .invitation-connector {
         margin: 10px auto 8px !important;
       }
-      /* Subtle balanced pastel watercolor washes (blush pink, soft sky blue, warm peach-skin) across middle sections */
-      #invitation.invitation-clean-section {
+      /* Single continuous watercolor canvas on <main> (richer rose-pink, pastel sky blue & warm peach-skin) so ZERO section seams can ever appear */
+      main.bg-background {
+        background-color: #feebe9 !important;
         background-image:
-          radial-gradient(ellipse 68% 52% at 14% 28%, rgba(252, 226, 206, 0.42) 0%, transparent 72%),
-          radial-gradient(ellipse 64% 50% at 88% 72%, rgba(199, 223, 251, 0.34) 0%, transparent 72%),
-          radial-gradient(ellipse 70% 45% at 50% 100%, rgba(254, 235, 233, 0.9) 0%, transparent 80%) !important;
+          radial-gradient(ellipse 75% 11% at 12% 16%, rgba(244, 182, 192, 0.42) 0%, transparent 72%),
+          radial-gradient(ellipse 72% 12% at 88% 24%, rgba(186, 216, 250, 0.40) 0%, transparent 72%),
+          radial-gradient(ellipse 76% 11% at 18% 34%, rgba(250, 216, 192, 0.44) 0%, transparent 72%),
+          radial-gradient(ellipse 74% 12% at 86% 44%, rgba(242, 176, 188, 0.44) 0%, transparent 72%),
+          radial-gradient(ellipse 72% 11% at 14% 55%, rgba(186, 216, 250, 0.40) 0%, transparent 72%),
+          radial-gradient(ellipse 76% 12% at 84% 66%, rgba(250, 216, 192, 0.44) 0%, transparent 72%),
+          radial-gradient(ellipse 74% 11% at 18% 76%, rgba(242, 176, 188, 0.44) 0%, transparent 72%),
+          radial-gradient(ellipse 70% 10% at 84% 84%, rgba(186, 216, 250, 0.36) 0%, transparent 72%) !important;
       }
-      .couple-pic-section {
-        background-image:
-          radial-gradient(ellipse 72% 50% at 50% 24%, rgba(199, 223, 251, 0.36) 0%, transparent 74%),
-          radial-gradient(ellipse 60% 48% at 16% 78%, rgba(250, 214, 218, 0.34) 0%, transparent 72%),
-          radial-gradient(ellipse 60% 48% at 86% 80%, rgba(252, 228, 208, 0.38) 0%, transparent 72%) !important;
-      }
-      #itinerary.claude-prog-section {
-        background-image:
-          radial-gradient(ellipse 66% 32% at 86% 14%, rgba(252, 226, 204, 0.42) 0%, transparent 72%),
-          radial-gradient(ellipse 64% 34% at 12% 46%, rgba(199, 223, 251, 0.32) 0%, transparent 72%),
-          radial-gradient(ellipse 68% 34% at 84% 78%, rgba(250, 214, 218, 0.34) 0%, transparent 72%),
-          radial-gradient(ellipse 60% 30% at 22% 94%, rgba(252, 228, 208, 0.34) 0%, transparent 72%) !important;
-      }
+      #invitation.invitation-clean-section,
+      .couple-pic-section,
+      #itinerary.claude-prog-section,
       #venue {
-        background-image:
-          radial-gradient(ellipse 72% 48% at 50% 26%, rgba(199, 223, 251, 0.34) 0%, transparent 74%),
-          radial-gradient(ellipse 64% 46% at 18% 76%, rgba(252, 226, 206, 0.38) 0%, transparent 72%),
-          radial-gradient(ellipse 64% 46% at 84% 72%, rgba(250, 214, 218, 0.32) 0%, transparent 72%) !important;
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
       }
       #travel-guide.travel-guide-section {
-        background:
-          radial-gradient(ellipse 66% 36% at 16% 24%, rgba(252, 226, 206, 0.40) 0%, transparent 72%),
-          radial-gradient(ellipse 64% 38% at 86% 52%, rgba(250, 214, 218, 0.32) 0%, transparent 72%),
-          linear-gradient(to bottom, #feebe9 0%, #feebe9 76%, #e4eaf7 91%, #c7dffb 100%) !important;
+        background: linear-gradient(to bottom, transparent 0%, transparent 62%, rgba(222, 232, 248, 0.65) 84%, #c7dffb 100%) !important;
       }
     </style>
   </head>
