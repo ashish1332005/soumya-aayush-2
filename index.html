@@ -2860,18 +2860,16 @@
       #invitation.invitation-clean-section .invitation-connector {
         margin: 10px auto 8px !important;
       }
-      /* Single continuous watercolor canvas on <main> (richer rose-pink, pastel sky blue & warm peach-skin) so ZERO section seams can ever appear */
+      /* Calm, eye-soothing pastel watercolor washes on <main> — crisp Hero flowers, exact #feebe9 seam match */
       main.bg-background {
         background-color: #feebe9 !important;
         background-image:
-          radial-gradient(ellipse 75% 11% at 12% 16%, rgba(244, 182, 192, 0.42) 0%, transparent 72%),
-          radial-gradient(ellipse 72% 12% at 88% 24%, rgba(186, 216, 250, 0.40) 0%, transparent 72%),
-          radial-gradient(ellipse 76% 11% at 18% 34%, rgba(250, 216, 192, 0.44) 0%, transparent 72%),
-          radial-gradient(ellipse 74% 12% at 86% 44%, rgba(242, 176, 188, 0.44) 0%, transparent 72%),
-          radial-gradient(ellipse 72% 11% at 14% 55%, rgba(186, 216, 250, 0.40) 0%, transparent 72%),
-          radial-gradient(ellipse 76% 12% at 84% 66%, rgba(250, 216, 192, 0.44) 0%, transparent 72%),
-          radial-gradient(ellipse 74% 11% at 18% 76%, rgba(242, 176, 188, 0.44) 0%, transparent 72%),
-          radial-gradient(ellipse 70% 10% at 84% 84%, rgba(186, 216, 250, 0.36) 0%, transparent 72%) !important;
+          radial-gradient(ellipse 78% 12% at 86% 28%, rgba(199, 223, 251, 0.22) 0%, transparent 74%),
+          radial-gradient(ellipse 76% 12% at 14% 40%, rgba(252, 226, 206, 0.26) 0%, transparent 74%),
+          radial-gradient(ellipse 78% 12% at 84% 52%, rgba(246, 198, 206, 0.22) 0%, transparent 74%),
+          radial-gradient(ellipse 74% 12% at 16% 64%, rgba(199, 223, 251, 0.20) 0%, transparent 74%),
+          radial-gradient(ellipse 76% 12% at 82% 76%, rgba(252, 226, 206, 0.24) 0%, transparent 74%),
+          radial-gradient(ellipse 74% 10% at 20% 85%, rgba(246, 198, 206, 0.20) 0%, transparent 74%) !important;
       }
       #invitation.invitation-clean-section,
       .couple-pic-section,
@@ -2882,20 +2880,18 @@
         background-image: none !important;
       }
       #travel-guide.travel-guide-section {
-        background: linear-gradient(to bottom, transparent 0%, transparent 62%, rgba(222, 232, 248, 0.65) 84%, #c7dffb 100%) !important;
+        background: linear-gradient(to bottom, transparent 0%, transparent 65%, rgba(222, 232, 248, 0.6) 85%, #c7dffb 100%) !important;
       }
-      /* Dissolve bottom of 1st Hero image transparently into <main> so ZERO seam appears between Section 1 & Section 2 */
       .hero-pastel-section {
-        background: transparent !important;
-        background-color: transparent !important;
+        background-color: #feebe9 !important;
       }
       .hero-pastel-section::after {
         content: none !important;
         display: none !important;
       }
       .hero-full-bg {
-        -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
-        mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+        -webkit-mask-image: none !important;
+        mask-image: none !important;
       }
     </style>
   </head>
