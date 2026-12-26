@@ -2912,12 +2912,20 @@
         -webkit-mask-image: none !important;
         mask-image: none !important;
       }
-      /* Curved "TAP TO OPEN" arc sitting cleanly above the gold AS wax seal with zero overlap */
+      /* Center the gold AS wax seal vertically (trims excess top paper flap) */
+      .ss-opening-envelope-media {
+        object-fit: cover !important;
+        object-position: 50% 74% !important;
+        transform: scale(1.13) translateY(-6%) !important;
+        transform-origin: center center !important;
+      }
+
+      /* Curved "TAP TO OPEN" arc sitting cleanly above the newly centered gold AS wax seal with zero overlap */
       .ss-curved-tap-btn {
         position: absolute;
         z-index: 30;
         left: 50%;
-        top: 34.5%;
+        top: 26%;
         transform: translateX(-50%);
         width: clamp(290px, 84vw, 390px);
         padding: 0;
@@ -2951,6 +2959,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=200"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=201"></script>
   </body>
 </html>
