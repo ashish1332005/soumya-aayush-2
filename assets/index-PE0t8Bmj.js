@@ -633,7 +633,7 @@ function CouplePhotoSection() {
               d.jsx("svg", { className: "wv k", viewBox: "0 0 800 60", preserveAspectRatio: "none", children: d.jsx("path", { fill: "#9fc0dc", d: "M0 22q50-22 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V60H0z" }) }),
               d.jsxs("svg", { className: "wv", viewBox: "0 0 800 60", preserveAspectRatio: "none", children: [
                 d.jsx("path", { fill: "#d5e4f0", d: "M0 20q50-20 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V60H0z" }),
-                d.jsx("path", { fill: "#feebe9", d: "M0 34q50-20 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V60H0z" })
+                d.jsx("path", { fill: "#feedeb", d: "M0 34q50-20 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V60H0z" })
               ] })
             ]
           }),
