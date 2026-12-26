@@ -2884,6 +2884,19 @@
       #travel-guide.travel-guide-section {
         background: linear-gradient(to bottom, transparent 0%, transparent 62%, rgba(222, 232, 248, 0.65) 84%, #c7dffb 100%) !important;
       }
+      /* Dissolve bottom of 1st Hero image transparently into <main> so ZERO seam appears between Section 1 & Section 2 */
+      .hero-pastel-section {
+        background: transparent !important;
+        background-color: transparent !important;
+      }
+      .hero-pastel-section::after {
+        content: none !important;
+        display: none !important;
+      }
+      .hero-full-bg {
+        -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+        mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+      }
     </style>
   </head>
   <body>
