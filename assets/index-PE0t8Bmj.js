@@ -659,13 +659,13 @@ function jV() {
   const glows = { kalash: "#f6dcc0", haldi: "#fbe7b5", music: "#e0d3f0", mandap: "#f7d3d6", lamp: "#cfe2f2" };
   const days = [
     ["6", "Saturday", [
-      ["Shubh Aarambh", "kalash", "", "", [["Hathdan", "7:00 am", 0], ["Kalash", "8:30 am", 0], ["Breakfast", "8:30 am", 1]]],
+      ["Shubh Aarambh", "kalash", "", "Join us as we begin our celebrations with the blessings of the Almighty.", [["Hathdan", "7:00 am", 0], ["Kalash", "8:30 am", 0], ["Breakfast", "8:30 am", 1]]],
       ["Haldi Hues & Cheer", "haldi", "", "A bright colourful afternoon of haldi, laughter & memories we’ll hold dear.", [["Carnival Bloom & Haldi", "10:30 am", 0], ["Lunch", "12:30 pm", 0]]],
       ["Surmayi Shaam", "music", "", "Dance, sing & celebrate love under the stars tonight.", [["Dinner", "5:00 pm", 1], ["Ring Ceremony & Sangeet", "7:30 pm", 0]]]
     ]],
     ["7", "Sunday", [
-      ["Sacred Vows", "mandap", "", "", [["Breakfast", "8:30 am", 0], ["Baraat Swagat & Toran", "10:30 am", 0], ["Varmala & Pheras", "11:30 am", 0], ["Sajjangot (Lunch)", "12:00 pm", 0]]],
-      ["Shubh Milan", "lamp", "", "", [["Dinner", "5:00 pm", 1], ["Reception", "7:00 pm", 1]]]
+      ["Sacred Vows", "mandap", "", "With loved ones near and promises true, we begin a lifetime as one, not two.", [["Breakfast", "8:30 am", 0], ["Baraat Swagat & Toran", "10:30 am", 0], ["Varmala & Pheras", "11:30 am", 0], ["Sajjangot (Lunch)", "12:00 pm", 0]]],
+      ["Shubh Milan", "lamp", "", "An evening of warm welcomes, joyous laughter & heartfelt celebrations together.", [["Dinner", "5:00 pm", 1], ["Reception", "7:00 pm", 1]]]
     ]]
   ];
   const ringSvg = '<svg viewBox="0 0 24 34" aria-hidden="true"><defs><linearGradient id="auRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9cf9d"/><stop offset=".5" stop-color="#b98a50"/><stop offset="1" stop-color="#dcbb84"/></linearGradient></defs><ellipse class="hl" cx="12" cy="18" rx="12" ry="16"/><circle cx="12" cy="21.5" r="8" fill="none" stroke="url(#auRing)" stroke-width="1.3"/><path d="M9.8 11.8L12 14.2l2.2-2.4" fill="none" stroke="#b98a50" stroke-width=".8" stroke-linecap="round"/><path fill="#f4f9fd" stroke="#9fb9cf" stroke-width=".5" stroke-linejoin="round" d="M8.2 8.6l1.7-2.3h4.2l1.7 2.3L12 13z"/><path fill="#d3e5f3" d="M10.4 8.6h3.2L12 13z"/><path fill="none" stroke="#9fb9cf" stroke-width=".4" d="M8.2 8.6h7.6"/></svg>';
