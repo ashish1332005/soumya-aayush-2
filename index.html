@@ -2915,20 +2915,19 @@
         -webkit-mask-image: none !important;
         mask-image: none !important;
       }
-      /* Center the gold AS wax seal vertically (trims excess top paper flap) */
+      /* Full 9:16 uncropped opening video (seal is already dead-center in wedding_invite_new_gate.mp4) */
       .ss-opening-envelope-media {
         object-fit: cover !important;
-        object-position: 50% 74% !important;
-        transform: scale(1.13) translateY(-6%) !important;
-        transform-origin: center center !important;
+        object-position: center center !important;
+        transform: none !important;
       }
 
-      /* Curved "TAP TO OPEN" arc sitting cleanly above the newly centered gold AS wax seal with zero overlap */
+      /* Curved "TAP TO OPEN" arc sitting cleanly above the centered gold AS wax seal */
       .ss-curved-tap-btn {
         position: absolute;
         z-index: 30;
         left: 50%;
-        top: 26%;
+        top: 25.5%;
         transform: translateX(-50%);
         width: clamp(290px, 84vw, 390px);
         padding: 0;
