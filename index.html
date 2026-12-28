@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preload" as="image" href="/assets/wedding/opening-first-frame.jpg?v=5">
+    <link rel="preload" as="image" href="/assets/wedding/opening-first-frame.jpg?v=6">
     <link rel="preload" as="image" href="/assets/wedding/hero-pastel-bg.jpg">
     <link rel="stylesheet" href="https://use.typekit.net/jzm0juw.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2922,11 +2922,12 @@
         -webkit-mask-image: none !important;
         mask-image: none !important;
       }
-      /* Full 9:16 uncropped opening video (seal is already dead-center in wedding_invite_new_gate.mp4) */
+      /* Center wax seal vertically for envelope_zoom_final_(1).mp4 */
       .ss-opening-envelope-media {
         object-fit: cover !important;
-        object-position: center center !important;
-        transform: none !important;
+        object-position: 50% 74% !important;
+        transform: scale(1.13) translateY(-6%) !important;
+        transform-origin: center center !important;
       }
 
       /* Curved "TAP TO OPEN" arc sitting cleanly above the centered gold AS wax seal */
@@ -2976,11 +2977,36 @@
         max-width: 92% !important;
         margin: 4px auto 0 !important;
       }
+      /* High-readability Playfair Display italic serif for Celebrations event headings + Android 100dvh Hero fit */
+      .claude-ev h3 {
+        font-family: 'Playfair Display', Georgia, serif !important;
+        font-style: italic !important;
+        font-weight: 600 !important;
+        font-size: clamp(21px, 5.5vw, 31px) !important;
+        color: #8f4452 !important;
+        letter-spacing: 0.01em !important;
+        line-height: 1.18 !important;
+        white-space: nowrap !important;
+      }
+      .hero-pastel-section {
+        min-height: 100dvh !important;
+        height: 100dvh !important;
+        padding: clamp(20px, 4dvh, 52px) 16px clamp(68px, 10dvh, 96px) !important;
+      }
+      .claude-hero-logo {
+        width: min(72vw, 35dvh, 320px) !important;
+      }
+      .hero-cd-wrap {
+        margin-top: clamp(10px, 2dvh, 18px) !important;
+      }
+      .ss-opening-scroll-cue {
+        bottom: max(16px, env(safe-area-inset-bottom)) !important;
+      }
     </style>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=206"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=207"></script>
   </body>
 </html>
  
