@@ -602,7 +602,12 @@ function bV(){
               d.jsx("p", {
                 className: "whitespace-nowrap text-[10px] sm:text-xs md:text-sm text-[#f5e7c7] font-medium tracking-normal invitation-parentage",
                 style: {fontFamily: "'Cormorant Garamond', 'Playfair Display', serif"},
-                children: "S/o Anil Raj Singhvi – Seema Singhvi"
+                children: "S/o Seema Anil Raj Singhvi"
+              }),
+              d.jsx("p", {
+                className: "text-[10px] sm:text-xs md:text-sm text-[#f5e7c7] font-medium tracking-normal invitation-grandparentage",
+                style: {fontFamily: "'EB Garamond', Georgia, serif"},
+                children: "G.S/o Late Smt. Kanchan Kanwar & Late Shree Kushpatraj Singhvi"
               })
             ]
           }),
@@ -1022,6 +1027,9 @@ function DressCodeSection(){
     { title: "With Best Compliments", items: [
       ["", "CHHAJED & CHHAJED CO.", "Chartered Accountants, Bhilwara"],
       ["", "CHHAJED FINANCIAL SERVICES", "Mumbai"]
+    ]},
+    { title: "Samdhi Family", items: [
+      ["", "Late Uttam Raj Singhvi, Late Lakshat Raj Singhvi, Dr. Barad Raj Singhvi, Chandar Raj Singhvi, Jaswant Raj Singhvi & Singhvi Family", "Bijainagar"]
     ]}
   ];
   return d.jsx("section", {
@@ -1144,8 +1152,6 @@ function ScratchMapReveal({ mapsUrl }) {
       className: "venue-scratch",
       "aria-label": "Scratch here to reveal the map link",
       onPointerDown: (event) => {
-        event.currentTarget.setPointerCapture(event.pointerId);
-        scratch(event);
       },
       onPointerMove: scratch,
       onPointerUp: stopScratch,
