@@ -602,12 +602,12 @@ function bV(){
               d.jsx("p", {
                 className: "whitespace-nowrap text-[10px] sm:text-xs md:text-sm text-[#f5e7c7] font-medium tracking-normal invitation-parentage",
                 style: {fontFamily: "'Cormorant Garamond', 'Playfair Display', serif"},
-                children: "S/o Seema Anil Raj Singhvi"
+                children: "S/o Seema Singhvi – Anil Raj Singhvi"
               }),
               d.jsx("p", {
                 className: "text-[10px] sm:text-xs md:text-sm text-[#f5e7c7] font-medium tracking-normal invitation-grandparentage",
                 style: {fontFamily: "'EB Garamond', Georgia, serif"},
-                children: "G.S/o Late Smt. Kanchan Kanwar & Late Shree Kushpatraj Singhvi"
+                children: "G.S/o Late Smt. Kanchan Kanwar – Late Shree Kushpatraj Singhvi"
               })
             ]
           }),
