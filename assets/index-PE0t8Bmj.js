@@ -1181,9 +1181,9 @@ function VenueSection() {
         initial: { opacity: 0, y: 30 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: !0 }, transition: { duration: 0.8 },
         className: "relative pt-12 sm:pt-16",
         children: [
-          d.jsx("div", { className: "relative z-20 -mb-10 sm:-mb-14 px-2 sm:px-4 flex justify-center", children: d.jsx(he.img, {
-            src: "/venue.webp", alt: "The Imperial Prime, Bhilwara",
-            className: "w-full max-w-[420px] sm:max-w-[460px] h-auto drop-shadow-[0_15px_25px_rgba(43,31,20,0.25)] select-none pointer-events-none",
+          d.jsx("div", { className: "relative z-20 -mb-6 sm:-mb-8 px-1 sm:px-4 flex justify-center", children: d.jsx(he.img, {
+            src: "/assets/wedding/venue_imperial_prime_nobg.png", alt: "The Imperial Prime, Bhilwara",
+            className: "w-full max-w-[560px] sm:max-w-[660px] h-auto drop-shadow-[0_12px_20px_rgba(77,58,55,0.16)] select-none pointer-events-none",
             draggable: !1, animate: { y: [0, -6, 0, 4, 0], rotate: [0, 0.4, 0, -0.4, 0], scale: [1, 1.015, 1, 1.008, 1] },
             transition: { duration: 6, repeat: 1/0, ease: "easeInOut" }
           }) }),
